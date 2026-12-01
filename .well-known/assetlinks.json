@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "la.bts.camera",
+    "sha256_cert_fingerprints": ["1B:21:5D:77:E3:E2:A7:82:41:E4:86:C8:73:F6:4A:1C:C2:55:DA:38:ED:98:34:7E:96:42:92:9A:9E:91:CF:58"]
+  }
+}]
