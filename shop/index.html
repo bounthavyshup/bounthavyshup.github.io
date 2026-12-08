@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ຈັດການຮ້ານ</title>
+<meta name="theme-color" content="#b91c1c">
+<meta name="description" content="ລະບົບຈັດການອໍເດີ້ ແລະ ສະຕັອກ ຮ້ານຂາຍເສື້ອຜ້າ ແລະ ເຄື່ອງໃຊ້ທົ່ວໄປ">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
+<link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ຈັດການຮ້ານ">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+  html,body{margin:0;height:100%;background:#7f1d1d;overflow:hidden}
+  iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:#fff7ee;padding-top:env(safe-area-inset-top);box-sizing:border-box}
+  #splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;
+    background:linear-gradient(160deg,#7f1d1d,#c81e1e 60%,#ea580c);color:#fde68a;font-family:'Noto Sans Lao',system-ui,sans-serif;z-index:2;transition:opacity .4s}
+  #splash img{width:120px;height:120px;border-radius:28px;box-shadow:0 10px 30px rgba(0,0,0,.35);animation:pop 1.2s ease-in-out infinite alternate}
+  #splash b{font-size:20px;color:#fff}
+  #splash span{font-size:14px;opacity:.85}
+  @keyframes pop{to{transform:scale(1.06)}}
+</style>
+</head>
+<body>
+<div id="splash">
+  <img src="icons/icon-512.png" alt="">
+  <b>ຮ້ານຂາຍເສື້ອຜ້າ ແລະ ເຄື່ອງໃຊ້ທົ່ວໄປ</b>
+  <span>ກຳລັງເປີດລະບົບຈັດການອໍເດີ້...</span>
+</div>
+<iframe id="app" src="https://script.google.com/macros/s/AKfycbxJp2WO-fne54c8-AiiknVEZl30I7r0jxYKrbi23vfUDUAAXOMf4QiooMp4q3x_76k/exec"
+  allow="camera; clipboard-write" title="ຈັດການຮ້ານ"></iframe>
+<script>
+  var app = document.getElementById('app'), sp = document.getElementById('splash');
+  app.addEventListener('load', function(){ setTimeout(function(){ sp.style.opacity = 0; setTimeout(function(){ sp.remove(); }, 450); }, 400); });
+  setTimeout(function(){ if (sp.parentNode) { sp.style.opacity = 0; setTimeout(function(){ sp.remove(); }, 450); } }, 8000);
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+</script>
+</body>
+</html>

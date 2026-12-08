@@ -1,0 +1,17 @@
+{
+  "name": "ຮ້ານຂາຍເສື້ອຜ້າ ແລະ ເຄື່ອງໃຊ້ທົ່ວໄປ - ຈັດການອໍເດີ້",
+  "short_name": "ຈັດການຮ້ານ",
+  "description": "ລະບົບຈັດການອໍເດີ້ ແລະ ສະຕັອກ ຈາກ Facebook Messenger",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#7f1d1d",
+  "theme_color": "#b91c1c",
+  "lang": "lo",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
